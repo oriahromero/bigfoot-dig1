@@ -1,6 +1,3 @@
-# project_demo1
-My second repository
-and the best one! (so far)
 
 # Bigfoot Dig: Design Doc v0.1
 
@@ -27,12 +24,12 @@ shovel breaks.
 - Bigfoot sits in the lower third; obstacles scroll down toward him.
 
 ## Hazards (v1)
-- Rock: TODO(you): how much damage? Visible bump in the snow.
-- Tree: TODO(you): instant death, heavy damage, or a lane blocker?
+- Rock: 20 points of damage. Visible bump in the snow.
+- Tree: 40 points of damage.
 
 ## Power-ups (v1)
-- Big shovel: TODO(you): more durability, wider dig, or both? Permanent or timed?
-- Repair pickup: TODO(you): restores how much?
+- Big shovel: No damage from rocks and tress, cleans your lane and the 2 beside you, for 8 sec.
+- Repair pickup: restore 50 points of damage.
 
 ## Difficulty curve
 Speed and spawn density increase with distance.
