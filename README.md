@@ -40,7 +40,7 @@ TODO(you): leave numbers blank until playtesting in Phase 2-3.
 
 ## NOT in v1
 Avalanches, storms, snow depth, "stay hidden" visibility meter,
-ads, online leaderboards, iOS.
+ads, online leaderboards.
 
 ## Future (planned architecture, not built)
 - v1.1: snow depth per cell (affects speed first).
