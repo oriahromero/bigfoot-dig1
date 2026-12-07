@@ -29,7 +29,7 @@ shovel breaks.
 - Tree: 40 points of damage.
 
 ## Power-ups (v1)
-- Big shovel: No damage from rocks and tress, cleans your lane and the 2 beside you, for 8 sec.
+- Big shovel: No damage from rocks and tress, cleans your lane and the 2 beside you, for 5 sec.
 - Repair pickup: restore 50 points of damage.
 
 ## Difficulty curve
