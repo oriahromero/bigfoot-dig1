@@ -24,6 +24,7 @@ shovel breaks.
 - Bigfoot sits in the lower third; obstacles scroll down toward him.
 
 ## Hazards (v1)
+- Max health: 100pt.
 - Rock: 20 points of damage. Visible bump in the snow.
 - Tree: 40 points of damage.
 
